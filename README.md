@@ -1,6 +1,6 @@
 # Sherlocks do Hack The Box
 
-Sou Pedro Carvalho, estudante de Segurança da Informação com foco em SOC e Blue Team. Neste repositório eu documento os Sherlocks que concluí no Hack The Box como prática de estudo em laboratório.
+Neste repositório eu documento os Sherlocks que concluí no Hack The Box como prática de estudo em laboratório.
 
 São 18 labs concluídos, todos de dificuldade Very Easy, cobrindo DFIR, análise de malware e threat intelligence. Em cada arquivo eu conto o cenário, o que eu investiguei, os achados principais e a conclusão que tirei da investigação.
 
